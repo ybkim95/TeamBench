@@ -156,4 +156,8 @@ Notes:
 
 ## License
 
-MIT (see [LICENSE](LICENSE)). Tasks adapted from public GitHub issue trackers and UCI datasets retain their respective upstream licenses.
+The [MIT License](LICENSE) permits commercial use, modification, and redistribution
+of the software. Include the copyright and permission notices in all copies or
+substantial portions of the software.
+
+Tasks adapted from public GitHub issue trackers and UCI datasets retain their respective upstream licenses.
